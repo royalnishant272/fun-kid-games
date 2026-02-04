@@ -1,0 +1,7 @@
+.zed
+v0
+app/games/**/node_modules
+app/public/games/color-match-pop/*
+app/public/games/minesweeper/*
+app/public/games/gary-world/*
+!app/public/games/**/.gitkeep
